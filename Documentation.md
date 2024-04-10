@@ -69,3 +69,27 @@ StepikaCore = "v[VERSION]",
 ```
 
 The version of the Stepika module.
+
+## Aurora
+
+Functions using the Aurora theming system.
+
+### Stepika.AuroraCreateInitialScroll()
+
+> **This is required to be inserted to ensure your plugin functions normally.**
+
+```
+Stepika.AuroraCreateInitialScroll()
+```
+
+Creates a frame and scrolling frame for your plugin. No additional data needed.
+
+### Stepika.AuroraCreateCollapsibleMenu()
+
+```
+Stepika.AuroraCreateCollapsibleMenu([NAME], [INTERNALONEWORDNAME], [DARKMODEICON], [LIGHTMODEICON], [VISIBLEBYDEFAULT], [PARENT])
+```
+
+To create a collapsible menu, you need to fill out certain fields.
+
+[NAME] is the title that the collapsible menu will have in the plugin. [INTERNALONEWORDNAME] is the name that will be used in the container with Closed/Open on the end. [DARKMODEICON] and [LIGHTMODEICON] are the icons next to the title depending on the theme. [VISIBLEBYDEFAULT] is whether the Closed or Open version will be open by default when a developer launches the plugin. [PARENT] is where the collapsible menu will be parented to, it should be the instance created from `Stepika.AuroraCreateInitialScroll()`.
